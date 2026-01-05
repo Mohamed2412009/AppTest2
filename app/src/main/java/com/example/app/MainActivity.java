@@ -82,5 +82,6 @@ public class MainActivity extends AppCompatActivity {
             capturedImage = (Bitmap) data.getExtras().get("data");
             imgPreview.setImageBitmap(capturedImage);
         }
-    }    }
+    }
+}
 
